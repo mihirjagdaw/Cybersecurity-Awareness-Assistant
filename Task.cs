@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace CybersecurityAwarenessChatbot
 {
-    class Task
+    public class Task
     {
         public string Title { get; set; }
         public string Description { get; set; }

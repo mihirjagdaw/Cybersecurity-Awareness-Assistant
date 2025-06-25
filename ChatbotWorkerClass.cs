@@ -595,8 +595,14 @@ namespace CybersecurityAwarenessChatbot
 
         }
 
+        public List<Task> GetTasks()
+        {
+            return tasks;
+        }
+
         public void HandleUserInput(TextBox txtUserInput, RichTextBox rtbOutput)
         {
+            // in the case a user needs to set a reminder
             if (TM.waitingForReminder)
             {
                 TM.HandleReminderInput(txtUserInput.Text.Trim());

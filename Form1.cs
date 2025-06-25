@@ -23,5 +23,12 @@ namespace CybersecurityAwarenessChatbot
         {
             chatbotWorker.HandleUserInput(tbInput, rtbOutput);
         }
+
+        private void btnTasks_Click(object sender, EventArgs e)
+        {
+            ViewTasks viewTasksForm = new ViewTasks(chatbotWorker.GetTasks(), this);
+            viewTasksForm.Show();
+            this.Hide();
+        }
     }
 }

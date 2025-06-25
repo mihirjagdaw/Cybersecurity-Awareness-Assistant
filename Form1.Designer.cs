@@ -31,30 +31,38 @@
             this.rtbOutput = new System.Windows.Forms.RichTextBox();
             this.tbInput = new System.Windows.Forms.TextBox();
             this.btnSend = new System.Windows.Forms.Button();
+            this.btnTasks = new System.Windows.Forms.Button();
+            this.btnQuiz = new System.Windows.Forms.Button();
+            this.btnHelp = new System.Windows.Forms.Button();
+            this.btnActivityLog = new System.Windows.Forms.Button();
+            this.pnlSidebar = new System.Windows.Forms.Panel();
+            this.tlpButtons = new System.Windows.Forms.TableLayoutPanel();
+            this.pnlSidebar.SuspendLayout();
+            this.tlpButtons.SuspendLayout();
             this.SuspendLayout();
             // 
             // rtbOutput
             // 
             this.rtbOutput.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rtbOutput.Location = new System.Drawing.Point(12, 12);
+            this.rtbOutput.Location = new System.Drawing.Point(287, 12);
             this.rtbOutput.Name = "rtbOutput";
             this.rtbOutput.ReadOnly = true;
-            this.rtbOutput.Size = new System.Drawing.Size(920, 448);
+            this.rtbOutput.Size = new System.Drawing.Size(1125, 712);
             this.rtbOutput.TabIndex = 0;
             this.rtbOutput.Text = "";
             // 
             // tbInput
             // 
             this.tbInput.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbInput.Location = new System.Drawing.Point(12, 466);
+            this.tbInput.Location = new System.Drawing.Point(287, 732);
             this.tbInput.Name = "tbInput";
-            this.tbInput.Size = new System.Drawing.Size(839, 24);
+            this.tbInput.Size = new System.Drawing.Size(1044, 24);
             this.tbInput.TabIndex = 1;
             // 
             // btnSend
             // 
             this.btnSend.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnSend.Location = new System.Drawing.Point(857, 464);
+            this.btnSend.Location = new System.Drawing.Point(1337, 730);
             this.btnSend.Name = "btnSend";
             this.btnSend.Size = new System.Drawing.Size(75, 29);
             this.btnSend.TabIndex = 2;
@@ -62,17 +70,104 @@
             this.btnSend.UseVisualStyleBackColor = true;
             this.btnSend.Click += new System.EventHandler(this.button1_Click);
             // 
+            // btnTasks
+            // 
+            this.btnTasks.BackColor = System.Drawing.SystemColors.ScrollBar;
+            this.btnTasks.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnTasks.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnTasks.ForeColor = System.Drawing.Color.Black;
+            this.btnTasks.Location = new System.Drawing.Point(3, 3);
+            this.btnTasks.Name = "btnTasks";
+            this.btnTasks.Size = new System.Drawing.Size(263, 180);
+            this.btnTasks.TabIndex = 3;
+            this.btnTasks.Text = "View Tasks";
+            this.btnTasks.UseVisualStyleBackColor = false;
+            this.btnTasks.Click += new System.EventHandler(this.btnTasks_Click);
+            // 
+            // btnQuiz
+            // 
+            this.btnQuiz.BackColor = System.Drawing.SystemColors.ScrollBar;
+            this.btnQuiz.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnQuiz.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnQuiz.ForeColor = System.Drawing.Color.Black;
+            this.btnQuiz.Location = new System.Drawing.Point(3, 189);
+            this.btnQuiz.Name = "btnQuiz";
+            this.btnQuiz.Size = new System.Drawing.Size(263, 180);
+            this.btnQuiz.TabIndex = 4;
+            this.btnQuiz.Text = "Quiz";
+            this.btnQuiz.UseVisualStyleBackColor = false;
+            // 
+            // btnHelp
+            // 
+            this.btnHelp.BackColor = System.Drawing.SystemColors.ScrollBar;
+            this.btnHelp.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnHelp.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnHelp.ForeColor = System.Drawing.Color.Black;
+            this.btnHelp.Location = new System.Drawing.Point(3, 561);
+            this.btnHelp.Name = "btnHelp";
+            this.btnHelp.Size = new System.Drawing.Size(263, 180);
+            this.btnHelp.TabIndex = 6;
+            this.btnHelp.Text = "Help";
+            this.btnHelp.UseVisualStyleBackColor = false;
+            // 
+            // btnActivityLog
+            // 
+            this.btnActivityLog.BackColor = System.Drawing.SystemColors.ScrollBar;
+            this.btnActivityLog.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnActivityLog.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnActivityLog.ForeColor = System.Drawing.Color.Black;
+            this.btnActivityLog.Location = new System.Drawing.Point(3, 375);
+            this.btnActivityLog.Name = "btnActivityLog";
+            this.btnActivityLog.Size = new System.Drawing.Size(263, 180);
+            this.btnActivityLog.TabIndex = 5;
+            this.btnActivityLog.Text = "Activity Log";
+            this.btnActivityLog.UseVisualStyleBackColor = false;
+            // 
+            // pnlSidebar
+            // 
+            this.pnlSidebar.Controls.Add(this.tlpButtons);
+            this.pnlSidebar.Location = new System.Drawing.Point(12, 12);
+            this.pnlSidebar.Name = "pnlSidebar";
+            this.pnlSidebar.Size = new System.Drawing.Size(269, 744);
+            this.pnlSidebar.TabIndex = 7;
+
+            // 
+            // tlpButtons
+            // 
+            this.tlpButtons.ColumnCount = 1;
+            this.tlpButtons.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpButtons.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.tlpButtons.Controls.Add(this.btnTasks, 0, 0);
+            this.tlpButtons.Controls.Add(this.btnActivityLog, 0, 2);
+            this.tlpButtons.Controls.Add(this.btnHelp, 0, 3);
+            this.tlpButtons.Controls.Add(this.btnQuiz, 0, 1);
+            this.tlpButtons.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tlpButtons.Location = new System.Drawing.Point(0, 0);
+            this.tlpButtons.Name = "tlpButtons";
+            this.tlpButtons.RowCount = 4;
+            this.tlpButtons.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 25F));
+            this.tlpButtons.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 25F));
+            this.tlpButtons.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 25F));
+            this.tlpButtons.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 25F));
+            this.tlpButtons.Size = new System.Drawing.Size(269, 744);
+            this.tlpButtons.TabIndex = 0;
+            // 
             // CAA_UI
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(944, 501);
+            this.BackColor = System.Drawing.SystemColors.WindowFrame;
+            this.ClientSize = new System.Drawing.Size(1424, 771);
+            this.Controls.Add(this.pnlSidebar);
             this.Controls.Add(this.btnSend);
             this.Controls.Add(this.tbInput);
             this.Controls.Add(this.rtbOutput);
             this.Name = "CAA_UI";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Cybersecurity Awareness Assistant ";
+            
+            this.pnlSidebar.ResumeLayout(false);
+            this.tlpButtons.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -83,6 +178,12 @@
         private System.Windows.Forms.RichTextBox rtbOutput;
         private System.Windows.Forms.TextBox tbInput;
         private System.Windows.Forms.Button btnSend;
+        private System.Windows.Forms.Button btnTasks;
+        private System.Windows.Forms.Button btnQuiz;
+        private System.Windows.Forms.Button btnHelp;
+        private System.Windows.Forms.Button btnActivityLog;
+        private System.Windows.Forms.Panel pnlSidebar;
+        private System.Windows.Forms.TableLayoutPanel tlpButtons;
     }
 }
 

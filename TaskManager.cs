@@ -52,10 +52,9 @@ namespace CybersecurityAwarenessChatbot
                     }
                     else
                     {
-                        rtbOutput.AppendText(
-                            $"🤖:  Invalid date format. Please enter a valid date in the format YYYY-MM-DD.");
+                        tasks.Add(new Task(title, description));
+                        rtbOutput.AppendText($"🤖:  Task '{title}' with description '{description}' has been added to your Task List without a reminder.\n");
                     }
-
                     break;
                 }
 
