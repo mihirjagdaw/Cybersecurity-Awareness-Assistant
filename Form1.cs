@@ -1,0 +1,27 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace CybersecurityAwarenessChatbot
+{
+    public partial class CAA_UI: Form
+    {
+        ChatbotWorkerClass chatbotWorker = new ChatbotWorkerClass();
+
+        public CAA_UI()
+        {
+            InitializeComponent();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            chatbotWorker.HandleUserInput(tbInput, rtbOutput);
+        }
+    }
+}
