@@ -44,27 +44,30 @@
             // rtbOutput
             // 
             this.rtbOutput.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rtbOutput.Location = new System.Drawing.Point(287, 12);
+            this.rtbOutput.Location = new System.Drawing.Point(383, 15);
+            this.rtbOutput.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.rtbOutput.Name = "rtbOutput";
             this.rtbOutput.ReadOnly = true;
-            this.rtbOutput.Size = new System.Drawing.Size(1125, 712);
+            this.rtbOutput.Size = new System.Drawing.Size(1499, 875);
             this.rtbOutput.TabIndex = 0;
             this.rtbOutput.Text = "";
             // 
             // tbInput
             // 
             this.tbInput.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbInput.Location = new System.Drawing.Point(287, 732);
+            this.tbInput.Location = new System.Drawing.Point(383, 901);
+            this.tbInput.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.tbInput.Name = "tbInput";
-            this.tbInput.Size = new System.Drawing.Size(1044, 24);
+            this.tbInput.Size = new System.Drawing.Size(1391, 24);
             this.tbInput.TabIndex = 1;
             // 
             // btnSend
             // 
             this.btnSend.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnSend.Location = new System.Drawing.Point(1337, 730);
+            this.btnSend.Location = new System.Drawing.Point(1783, 898);
+            this.btnSend.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnSend.Name = "btnSend";
-            this.btnSend.Size = new System.Drawing.Size(75, 29);
+            this.btnSend.Size = new System.Drawing.Size(100, 36);
             this.btnSend.TabIndex = 2;
             this.btnSend.Text = "Send";
             this.btnSend.UseVisualStyleBackColor = true;
@@ -76,9 +79,10 @@
             this.btnTasks.Dock = System.Windows.Forms.DockStyle.Fill;
             this.btnTasks.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnTasks.ForeColor = System.Drawing.Color.Black;
-            this.btnTasks.Location = new System.Drawing.Point(3, 3);
+            this.btnTasks.Location = new System.Drawing.Point(4, 4);
+            this.btnTasks.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnTasks.Name = "btnTasks";
-            this.btnTasks.Size = new System.Drawing.Size(263, 180);
+            this.btnTasks.Size = new System.Drawing.Size(351, 221);
             this.btnTasks.TabIndex = 3;
             this.btnTasks.Text = "View Tasks";
             this.btnTasks.UseVisualStyleBackColor = false;
@@ -90,12 +94,14 @@
             this.btnQuiz.Dock = System.Windows.Forms.DockStyle.Fill;
             this.btnQuiz.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnQuiz.ForeColor = System.Drawing.Color.Black;
-            this.btnQuiz.Location = new System.Drawing.Point(3, 189);
+            this.btnQuiz.Location = new System.Drawing.Point(4, 233);
+            this.btnQuiz.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnQuiz.Name = "btnQuiz";
-            this.btnQuiz.Size = new System.Drawing.Size(263, 180);
+            this.btnQuiz.Size = new System.Drawing.Size(351, 221);
             this.btnQuiz.TabIndex = 4;
             this.btnQuiz.Text = "Quiz";
             this.btnQuiz.UseVisualStyleBackColor = false;
+            this.btnQuiz.Click += new System.EventHandler(this.btnQuiz_Click);
             // 
             // btnHelp
             // 
@@ -103,9 +109,10 @@
             this.btnHelp.Dock = System.Windows.Forms.DockStyle.Fill;
             this.btnHelp.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnHelp.ForeColor = System.Drawing.Color.Black;
-            this.btnHelp.Location = new System.Drawing.Point(3, 561);
+            this.btnHelp.Location = new System.Drawing.Point(4, 691);
+            this.btnHelp.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnHelp.Name = "btnHelp";
-            this.btnHelp.Size = new System.Drawing.Size(263, 180);
+            this.btnHelp.Size = new System.Drawing.Size(351, 221);
             this.btnHelp.TabIndex = 6;
             this.btnHelp.Text = "Help";
             this.btnHelp.UseVisualStyleBackColor = false;
@@ -116,9 +123,10 @@
             this.btnActivityLog.Dock = System.Windows.Forms.DockStyle.Fill;
             this.btnActivityLog.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnActivityLog.ForeColor = System.Drawing.Color.Black;
-            this.btnActivityLog.Location = new System.Drawing.Point(3, 375);
+            this.btnActivityLog.Location = new System.Drawing.Point(4, 462);
+            this.btnActivityLog.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnActivityLog.Name = "btnActivityLog";
-            this.btnActivityLog.Size = new System.Drawing.Size(263, 180);
+            this.btnActivityLog.Size = new System.Drawing.Size(351, 221);
             this.btnActivityLog.TabIndex = 5;
             this.btnActivityLog.Text = "Activity Log";
             this.btnActivityLog.UseVisualStyleBackColor = false;
@@ -126,46 +134,47 @@
             // pnlSidebar
             // 
             this.pnlSidebar.Controls.Add(this.tlpButtons);
-            this.pnlSidebar.Location = new System.Drawing.Point(12, 12);
+            this.pnlSidebar.Location = new System.Drawing.Point(16, 15);
+            this.pnlSidebar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.pnlSidebar.Name = "pnlSidebar";
-            this.pnlSidebar.Size = new System.Drawing.Size(269, 744);
+            this.pnlSidebar.Size = new System.Drawing.Size(359, 916);
             this.pnlSidebar.TabIndex = 7;
-
             // 
             // tlpButtons
             // 
             this.tlpButtons.ColumnCount = 1;
             this.tlpButtons.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlpButtons.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.tlpButtons.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 27F));
             this.tlpButtons.Controls.Add(this.btnTasks, 0, 0);
             this.tlpButtons.Controls.Add(this.btnActivityLog, 0, 2);
             this.tlpButtons.Controls.Add(this.btnHelp, 0, 3);
             this.tlpButtons.Controls.Add(this.btnQuiz, 0, 1);
             this.tlpButtons.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tlpButtons.Location = new System.Drawing.Point(0, 0);
+            this.tlpButtons.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.tlpButtons.Name = "tlpButtons";
             this.tlpButtons.RowCount = 4;
             this.tlpButtons.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 25F));
             this.tlpButtons.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 25F));
             this.tlpButtons.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 25F));
             this.tlpButtons.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 25F));
-            this.tlpButtons.Size = new System.Drawing.Size(269, 744);
+            this.tlpButtons.Size = new System.Drawing.Size(359, 916);
             this.tlpButtons.TabIndex = 0;
             // 
             // CAA_UI
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.WindowFrame;
-            this.ClientSize = new System.Drawing.Size(1424, 771);
+            this.ClientSize = new System.Drawing.Size(1899, 949);
             this.Controls.Add(this.pnlSidebar);
             this.Controls.Add(this.btnSend);
             this.Controls.Add(this.tbInput);
             this.Controls.Add(this.rtbOutput);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "CAA_UI";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Cybersecurity Awareness Assistant ";
-            
             this.pnlSidebar.ResumeLayout(false);
             this.tlpButtons.ResumeLayout(false);
             this.ResumeLayout(false);

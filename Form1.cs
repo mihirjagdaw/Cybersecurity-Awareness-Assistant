@@ -30,5 +30,16 @@ namespace CybersecurityAwarenessChatbot
             viewTasksForm.Show();
             this.Hide();
         }
+
+        private void btnQuiz_Click(object sender, EventArgs e)
+        {
+            QuizForm quizForm = new QuizForm();
+            quizForm.Show();
+            this.Hide();
+            quizForm.FormClosed += (s, args) =>
+            {
+                this.Show();
+            };
+        }
     }
 }
