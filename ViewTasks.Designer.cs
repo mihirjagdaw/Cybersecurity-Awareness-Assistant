@@ -42,7 +42,7 @@
             this.Title,
             this.Description,
             this.Reminder});
-            this.listViewTasks.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.listViewTasks.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.listViewTasks.HideSelection = false;
             this.listViewTasks.Location = new System.Drawing.Point(21, 36);
             this.listViewTasks.Name = "listViewTasks";
@@ -55,17 +55,17 @@
             // Title
             // 
             this.Title.Text = "Title";
-            this.Title.Width = 150;
+            this.Title.Width = 160;
             // 
             // Description
             // 
             this.Description.Text = "Description";
-            this.Description.Width = 463;
+            this.Description.Width = 500;
             // 
             // Reminder
             // 
             this.Reminder.Text = "Reminder";
-            this.Reminder.Width = 150;
+            this.Reminder.Width = 100;
             // 
             // btnDelete
             // 

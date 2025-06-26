@@ -503,90 +503,26 @@ namespace CybersecurityAwarenessChatbot
 
         };
 
-        // List of cybersecurity related tasks (AI-generated)
-        private readonly Dictionary<string, string> cybersecTasks = new Dictionary<string, string>
-{
-    {
-        "Update Software",
-        "Ensure all applications and operating systems are updated to the latest versions to patch security vulnerabilities."
-    },
-    {
-        "Change Passwords",
-        "Change passwords regularly for important accounts and ensure they are strong and unique."
-    },
-    {
-        "Enable Two-Factor Authentication",
-        "Set up 2FA on all accounts that support it to add an extra layer of protection."
-    },
-    {
-        "Backup Data",
-        "Create secure backups of important data either to the cloud or an external drive."
-    },
-    {
-        "Check for Phishing Emails",
-        "Carefully review inbox for any suspicious or unexpected emails that could be phishing attempts."
-    },
-    {
-        "Review Account Activity",
-        "Check recent login activity on major accounts to spot any unauthorized access."
-    },
-    {
-        "Install Antivirus Software",
-        "Ensure up-to-date antivirus software is running on all devices."
-    },
-    {
-        "Run a Full Virus Scan",
-        "Perform a complete scan of the system to detect any hidden malware."
-    },
-    {
-        "Secure Wi-Fi Network",
-        "Change Wi-Fi password regularly and use WPA3 encryption if available."
-    },
-    {
-        "Delete Unused Accounts",
-        "Identify and remove accounts no longer used to reduce exposure online."
-    },
-    {
-        "Educate Yourself on Phishing",
-        "Spend time reading or watching content to learn how to spot phishing attacks and improve protection."
-    },
-    {
-        "Review App Permissions",
-        "Go through permissions granted to mobile apps and revoke any unnecessary ones."
-    },
-    {
-        "Use a Password Manager",
-        "Set up and use a trusted password manager to securely store credentials."
-    },
-    {
-        "Enable Firewall",
-        "Make sure the operating system's firewall is turned on and properly configured."
-    },
-    {
-        "Test Your Backups",
-        "Verify that backup files are accessible and restorable when needed."
-    },
-    {
-        "Perform a Dark Web Scan",
-        "Use trusted services to check if personal data has been exposed on the dark web."
-    },
-    {
-        "Secure Social Media",
-        "Review privacy settings on social media and limit public exposure of information."
-    },
-    {
-        "Uninstall Unused Software",
-        "Remove software no longer used to reduce potential security risks."
-    },
-    {
-        "Encrypt Sensitive Files",
-        "Apply encryption to files or folders containing personal or financial information to keep them safe."
-    },
-    {
-        "Review Browser Extensions",
-        "Audit and remove browser extensions that are unused or untrusted."
-    }
-};
+        // List of phrases to use when creating tasks
+        List<string> addTaskPhrases = new List<string>
+        {
+            "add a task",
+            "set a reminder to",
+            "remind me to",
+            "create a task",
+            "schedule something for",
+            "make a note to",
+            "remember to",
+            "add reminder for",
+            "note to self",
+            "put on my to-do list",
+            "add this to my tasks",
+            "set a task for",
+            "remind me that I need to",
+            "log a task",
+            "make sure I don't forget to"
+        };
+
 
         // Creates a random number each time it is called
         private readonly Random random = new Random();
@@ -643,10 +579,13 @@ namespace CybersecurityAwarenessChatbot
             }
 
             // 3) Task creation
-            if (message.IndexOf("add task", StringComparison.OrdinalIgnoreCase) >= 0)
+            foreach (string phrase in addTaskPhrases)
             {
-                TM.addTask(message, tasks, cybersecTasks, rtbOutput, txtUserInput);
-                return;
+                if (message.IndexOf(phrase, StringComparison.OrdinalIgnoreCase) >= 0)
+                {
+                    TM.addTask(message, tasks, rtbOutput, txtUserInput);
+                    return;
+                }
             }
 
             // 4) Trigger response logic
@@ -708,3 +647,13 @@ namespace CybersecurityAwarenessChatbot
 
     }
 }
+
+// === References ===
+
+//   Disclosure of AI Usage in my Assessment
+
+//   Tool Used: ChatGPT
+//   Sections: List<string> addTaskPhrases
+//   Purpose: I used ChatGPT to generate a list of common phrases users would use to add a task.
+//   Date Used: 26-06-2025
+//   Link to chat:  https://chatgpt.com/share/685dc0ed-c108-8011-977f-47e7491c2a7f
