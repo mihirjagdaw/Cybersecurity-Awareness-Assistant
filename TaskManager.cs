@@ -334,6 +334,7 @@ namespace CybersecurityAwarenessChatbot
                         else
                         {
                             tasks.Add(new Task(taskKey, description));
+                            ActivityLogger.LogActivity($"Task created: {taskKey}");
                             rtbOutput.AppendText($"🤖:  Task '{taskKey}' with description '{description}' has been added to your Task List without a reminder.\n");
                         }
 
@@ -362,6 +363,7 @@ namespace CybersecurityAwarenessChatbot
             if (DateTime.TryParse(input, out parsedDate))
             {
                 tasksRef.Add(new Task(tempTitle, tempDescription, parsedDate));
+                ActivityLogger.LogActivity($"Task created with reminder: {tempTitle} for {parsedDate}.");
                 rtbRef.AppendText($"🤖:  Task '{tempTitle}' with description '{tempDescription}' has been added to your Task List with a reminder set for {parsedDate.ToShortDateString()}.\n");
 
                 // Reset the temporary variables and waiting state

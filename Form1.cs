@@ -13,6 +13,8 @@ namespace CybersecurityAwarenessChatbot
     public partial class CAA_UI: Form
     {
         ChatbotWorkerClass chatbotWorker = new ChatbotWorkerClass();
+        private List<string> activityLog = new List<string>();
+        
 
         public CAA_UI()
         {
@@ -33,6 +35,7 @@ namespace CybersecurityAwarenessChatbot
 
         private void btnQuiz_Click(object sender, EventArgs e)
         {
+            ActivityLogger.LogActivity("Quiz started.");
             QuizForm quizForm = new QuizForm();
             quizForm.Show();
             this.Hide();
@@ -40,6 +43,22 @@ namespace CybersecurityAwarenessChatbot
             {
                 this.Show();
             };
+        }
+
+        private void btnActivityLog_Click(object sender, EventArgs e)
+        {
+            ActivityLog activityLogForm = new ActivityLog();
+            activityLogForm.Show();
+            this.Hide();
+            activityLogForm.FormClosed += (s, args) =>
+            {
+                this.Show();
+            };
+        }
+
+        private void CAA_UI_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

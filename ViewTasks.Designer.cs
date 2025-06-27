@@ -38,11 +38,13 @@
             // 
             // listViewTasks
             // 
+            this.listViewTasks.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(44)))), ((int)(((byte)(44)))), ((int)(((byte)(44)))));
             this.listViewTasks.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
             this.Title,
             this.Description,
             this.Reminder});
             this.listViewTasks.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.listViewTasks.ForeColor = System.Drawing.Color.White;
             this.listViewTasks.HideSelection = false;
             this.listViewTasks.Location = new System.Drawing.Point(21, 36);
             this.listViewTasks.Name = "listViewTasks";
@@ -83,19 +85,21 @@
             // 
             // lblTasks
             // 
-            this.lblTasks.AutoSize = true;
-            this.lblTasks.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTasks.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTasks.ForeColor = System.Drawing.Color.White;
             this.lblTasks.Location = new System.Drawing.Point(17, 9);
             this.lblTasks.Name = "lblTasks";
-            this.lblTasks.Size = new System.Drawing.Size(70, 24);
+            this.lblTasks.Size = new System.Drawing.Size(771, 24);
             this.lblTasks.TabIndex = 2;
-            this.lblTasks.Text = "Tasks:";
+            this.lblTasks.Text = "📋 Tasks:";
+            this.lblTasks.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.lblTasks.Click += new System.EventHandler(this.label1_Click);
             // 
             // ViewTasks
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.lblTasks);
             this.Controls.Add(this.btnDelete);
@@ -105,7 +109,6 @@
             this.Text = "Task Manager";
             this.Load += new System.EventHandler(this.ViewTasks_Load);
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 

@@ -141,6 +141,7 @@ namespace CybersecurityAwarenessChatbot
 
         private async void btnSubmit_Click(object sender, EventArgs e)
         {
+            btnSubmit.Enabled = false; // Disable the button to prevent multiple submissions
             int selectedAnswerIndex = -1;
 
             for (int i = 0; i < grpAnswers.Controls.Count; i++)
@@ -155,6 +156,7 @@ namespace CybersecurityAwarenessChatbot
             if (selectedAnswerIndex == -1)
             {
                 MessageBox.Show("Please select an answer.");
+                btnSubmit.Enabled = true; // Re-enable the button if no answer is selected
                 return;
             }
 
@@ -177,6 +179,7 @@ namespace CybersecurityAwarenessChatbot
             if (currentQuestionIndex < questions.Count)
             {
                 loadQuestion();
+                btnSubmit.Enabled = true; // Re-enable the button for the next question
             }
             else
             {
@@ -207,6 +210,7 @@ namespace CybersecurityAwarenessChatbot
 
         private void showFinalScore()
         {
+            ActivityLogger.LogActivity($"Quiz completed with a score of {score}/{questions.Count}.");
             string message;
             if (score > 6)
             {

@@ -595,6 +595,7 @@ namespace CybersecurityAwarenessChatbot
                 if (message.IndexOf(trigger, StringComparison.OrdinalIgnoreCase) >= 0)
                 {
                     currentTopic = trigger;
+                    ActivityLogger.LogActivity($"Topic identified: {currentTopic}.");
                     triggerFound = true;
 
                     string moodResponse = getMoodResponse(message);

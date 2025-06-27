@@ -38,21 +38,20 @@
             // lblQuestion
             // 
             this.lblQuestion.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblQuestion.Location = new System.Drawing.Point(19, 105);
-            this.lblQuestion.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblQuestion.ForeColor = System.Drawing.Color.White;
+            this.lblQuestion.Location = new System.Drawing.Point(12, 48);
             this.lblQuestion.Name = "lblQuestion";
-            this.lblQuestion.Size = new System.Drawing.Size(1029, 60);
+            this.lblQuestion.Size = new System.Drawing.Size(777, 49);
             this.lblQuestion.TabIndex = 0;
             this.lblQuestion.Click += new System.EventHandler(this.lblQuestion_Click);
             // 
             // grpAnswers
             // 
             this.grpAnswers.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.grpAnswers.Location = new System.Drawing.Point(19, 229);
-            this.grpAnswers.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.grpAnswers.ForeColor = System.Drawing.Color.White;
+            this.grpAnswers.Location = new System.Drawing.Point(14, 186);
             this.grpAnswers.Name = "grpAnswers";
-            this.grpAnswers.Padding = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.grpAnswers.Size = new System.Drawing.Size(1032, 249);
+            this.grpAnswers.Size = new System.Drawing.Size(774, 202);
             this.grpAnswers.TabIndex = 1;
             this.grpAnswers.TabStop = false;
             this.grpAnswers.Text = "Select your answer here:";
@@ -63,10 +62,9 @@
             this.btnSubmit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSubmit.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSubmit.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.btnSubmit.Location = new System.Drawing.Point(935, 486);
-            this.btnSubmit.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnSubmit.Location = new System.Drawing.Point(701, 395);
             this.btnSubmit.Name = "btnSubmit";
-            this.btnSubmit.Size = new System.Drawing.Size(116, 43);
+            this.btnSubmit.Size = new System.Drawing.Size(87, 35);
             this.btnSubmit.TabIndex = 2;
             this.btnSubmit.Text = "SUBMIT";
             this.btnSubmit.UseVisualStyleBackColor = false;
@@ -75,40 +73,42 @@
             // lblFeedback
             // 
             this.lblFeedback.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblFeedback.Location = new System.Drawing.Point(16, 165);
+            this.lblFeedback.Location = new System.Drawing.Point(14, 97);
+            this.lblFeedback.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblFeedback.Name = "lblFeedback";
-            this.lblFeedback.Size = new System.Drawing.Size(1032, 60);
+            this.lblFeedback.Size = new System.Drawing.Size(774, 49);
             this.lblFeedback.TabIndex = 3;
             this.lblFeedback.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.lblFeedback.Click += new System.EventHandler(this.lblFeedback_Click);
             // 
             // lblHeading
             // 
-            this.lblHeading.AutoSize = true;
-            this.lblHeading.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblHeading.Location = new System.Drawing.Point(18, 9);
+            this.lblHeading.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblHeading.ForeColor = System.Drawing.Color.White;
+            this.lblHeading.Location = new System.Drawing.Point(13, 9);
+            this.lblHeading.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblHeading.Name = "lblHeading";
-            this.lblHeading.Size = new System.Drawing.Size(112, 24);
+            this.lblHeading.Size = new System.Drawing.Size(776, 29);
             this.lblHeading.TabIndex = 4;
-            this.lblHeading.Text = "Quiz Time!";
+            this.lblHeading.Text = "🧠 Quiz Time!";
+            this.lblHeading.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // QuizForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1067, 554);
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
+            this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.lblHeading);
             this.Controls.Add(this.lblFeedback);
             this.Controls.Add(this.btnSubmit);
             this.Controls.Add(this.grpAnswers);
             this.Controls.Add(this.lblQuestion);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "QuizForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "QuizForm";
             this.Load += new System.EventHandler(this.QuizForm_Load);
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
